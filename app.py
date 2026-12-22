@@ -21,7 +21,7 @@ if st.button("Check Message"):
     if message.strip():
 
         prediction = model.predict([message])[0]
-
+        st.write("Debug Prediction:", prediction)
         if prediction == "Scam":
             st.error("⚠️ Warning! This message may be a SCAM!")
 
