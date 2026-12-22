@@ -71,6 +71,17 @@ python predict.py
 ## ⚠️ Disclaimer
 This project is developed for educational purposes. It uses a small sample dataset and its predictions are not guaranteed to be accurate. It should not be used as the sole method for identifying scams.
 
+
+## Testing Results
+
+| Test Message | Prediction |
+|---|---|
+| Free iPhone offer | SCAM |
+| College message | SAFE |
+| Bank account warning | SCAM |
+
+All 3 test cases passed successfully.
+
 ## 👩‍💻 Developer
 **Elanthalir**
 
